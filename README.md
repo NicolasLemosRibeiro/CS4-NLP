@@ -17,6 +17,8 @@ Sprints 3 e 4 do Challenge. O protótipo usa dados simulados de quatro motores d
 
 ## Executar no Colab
 
+Os dois notebooks foram executados e validados no ambiente hospedado do Google Colab.
+
 1. Neste repositório privado, baixe um ZIP pelo menu **Code → Download ZIP**.
 2. No Colab, abra **File → Upload notebook** e envie o arquivo `.ipynb` da sprint.
 3. Execute as células em ordem. Quando a primeira célula solicitar, envie o ZIP do repositório. Ela localizará o código e instalará as dependências.
