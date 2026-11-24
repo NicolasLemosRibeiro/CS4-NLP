@@ -14,5 +14,23 @@
     "versao_documento": "37-2025-06",
     "documento": "WEG 50033244, manual geral de motores elétricos",
     "url": "https://static.weg.net/medias/downloadcenter/h0c/hfd/WEG-WMO-iom-installation-operation-and-maintenance-manual-of-electric-motors-50033244-manual-pt-en-es-web.pdf"
+  },
+  "abb-datasheet": {
+    "fabricante": "ABB",
+    "familia": "baixa tensão",
+    "documento_id": "ABB-9AKK108472A7720",
+    "versao_documento": "A-2025-08",
+    "documento": "ABB 9AKK108472A7720, datasheet rev. A",
+    "url": "https://library.e.abb.com/public/cf5cc5ac5af64633a9035574b21c991b/9AKK108472A7720_en_A.pdf",
+    "ativos": ["MT-042"]
+  },
+  "ficha-mt063": {
+    "fabricante": "WEG",
+    "familia": "baixa tensão",
+    "documento_id": "MP-MT063-01",
+    "versao_documento": "1.0.0",
+    "documento": "Ficha de manutenção simulada MP-MT063-01, v1.0.0",
+    "url": "https://github.com/NicolasLemosRibeiro/CS4-NLP/blob/main/dados/manuais/ficha-mt063.md",
+    "ativos": ["MT-063"]
   }
 }

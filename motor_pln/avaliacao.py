@@ -92,7 +92,7 @@ def executar_cenarios(indice, seletor):
             turnos.append({
                 "pergunta": pergunta, "texto": resposta.texto, "confianca": resposta.confianca,
                 "telemetria": resposta.telemetria, "fonte": fonte.citacao if fonte else "",
-                "chunk": fonte.id if fonte else "", "url": fonte.url + f"#page={fonte.pagina}" if fonte else "",
+                "chunk": fonte.id if fonte else "", "url": fonte.link if fonte else "",
                 "recuperados": [p.chunk.id for p in resposta.recuperados],
                 "tipo": resposta.tipo, "fontes_motivadoras": resposta.fontes_motivadoras,
             })
@@ -165,31 +165,23 @@ def avaliar_limites(indice, seletor):
     }}
 
 
-def demonstrar_governanca(indice, seletor):
-    from .governanca import AcessoNegado
+def consultar_fontes_complementares(indice, seletor):
     from .rag import criar_chat_demo
 
-    operador = criar_chat_demo(indice, seletor, "MT-042")
-    consulta = criar_chat_demo(indice, seletor, "MT-042", perfil="consulta_documental_demo")
-    pergunta = "Com aquecimento em operação e desequilíbrio de tensão nos terminais, o que verificar?"
-    recomendacao = operador.perguntar(pergunta)
-    operador.decidir(recomendacao.trace_id, "aceitou")
-    documental = consulta.perguntar(pergunta)
-    revisao = operador.perguntar("Qual torque em Nm devo aplicar aos parafusos da base do motor?")
-    operador.decidir(revisao.trace_id, "escalou")
-    try:
-        criar_chat_demo(indice, seletor, "MT-017", perfil="consulta_documental_demo")
-    except AcessoNegado:
-        ativo_protegido = True
-    else:
-        ativo_protegido = False
-    return {
-        "ativo_fora_do_escopo_recusado": ativo_protegido,
-        "resposta_sem_telemetria": documental.formatar(),
-        "recomendacao": operador.auditoria.evidencia(recomendacao.trace_id),
-        "consulta_documental": consulta.auditoria.evidencia(documental.trace_id),
-        "revisao_humana": operador.auditoria.evidencia(revisao.trace_id),
-    }
+    consultas = [
+        ("MT-042", "Qual é a potência nominal do motor M2BAX 160MLA 4 segundo o datasheet?",
+         "abb-datasheet-dados-nominais-1"),
+        ("MT-063", "Na ficha de manutenção preventiva MP-MT063-01, qual horímetro foi registrado e qual é o estado da inspeção?",
+         "ficha-mt063-registro-1"),
+    ]
+    saida = []
+    for ativo, pergunta, esperado in consultas:
+        resposta = criar_chat_demo(indice, seletor, ativo).perguntar(pergunta)
+        if resposta.passagem is None or resposta.passagem.id != esperado:
+            raise AssertionError(f"O assistente não recuperou a fonte esperada para {ativo}: {esperado}.")
+        saida.append({"ativo": ativo, "pergunta": pergunta, "resposta": resposta.texto,
+                      "fonte": resposta.passagem.citacao, "url": resposta.passagem.link})
+    return saida
 
 
 def main():
@@ -211,7 +203,7 @@ def main():
         salvar_json(resultados, "sprint4.json")
         salvar_json(executar_cenarios(indice, seletor), "demonstracao.json")
         salvar_json(avaliar_limites(indice, seletor), "limites.json")
-        salvar_json(demonstrar_governanca(indice, seletor), "auditoria_demo.json")
+        consultar_fontes_complementares(indice, seletor)
         print("Sprint 4:", resultados["metricas"])
 
 

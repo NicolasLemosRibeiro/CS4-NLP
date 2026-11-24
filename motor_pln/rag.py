@@ -72,6 +72,7 @@ class Chunk:
     titulo: str
     texto: str
     url: str
+    ativos: tuple[str, ...] = ()
 
     @property
     def indexavel(self):
@@ -84,6 +85,10 @@ class Chunk:
     @property
     def citacao(self):
         return f"{self.documento}, {self.secao}, p. {self.pagina} [{self.id}]"
+
+    @property
+    def link(self):
+        return f"{self.url}#page={self.pagina}" if self.url.endswith(".pdf") else self.url
 
 
 def dividir_secao(texto, limite):
@@ -114,6 +119,7 @@ def carregar_chunks(limite=110):
     fontes = json.loads((pasta / "fontes.json").read_text(encoding="utf-8"))
     chunks = []
     for chave, fonte in fontes.items():
+        fonte["ativos"] = tuple(fonte.get("ativos", ()))
         texto = (pasta / f"{chave}.md").read_text(encoding="utf-8")
         secoes = re.split(r"(?m)^## (.+)\n", texto)
         for cabecalho, corpo in zip(secoes[1::2], secoes[2::2]):
@@ -177,6 +183,7 @@ class IndiceVetorial:
             raise ValueError("Informe uma pergunta e um k positivo")
         elegiveis = [i for i, c in enumerate(self.chunks)
                      if c.fabricante == estado["fabricante"] and c.familia == estado["familia"]
+                     and (not c.ativos or estado.get("ativo") in c.ativos)
                      and c.chave_documento in documentos_autorizados]
         if not elegiveis:
             return []
@@ -261,7 +268,7 @@ class Resposta:
     def formatar(self):
         partes = [self.texto]
         if self.passagem:
-            partes.extend([f"Fonte técnica: {self.passagem.citacao}", self.passagem.url + f"#page={self.passagem.pagina}",
+            partes.extend([f"Fonte técnica: {self.passagem.citacao}", self.passagem.link,
                            f"Confiança documental: {self.confianca}."])
         if self.tipo == "consulta_documental" and self.passagem:
             partes.append("Consulta documental. A aplicação ao ativo depende de validação da manutenção.")

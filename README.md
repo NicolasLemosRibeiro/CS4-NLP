@@ -1,6 +1,6 @@
 # FIAP × Forzy · PLN para motores elétricos
 
-Sprints 3 e 4 do Challenge. O protótipo usa dados simulados de quatro motores de baixa tensão e passagens derivadas dos manuais oficiais da ABB e da WEG.
+Sprints 3 e 4 do Challenge. O protótipo usa dados simulados de quatro motores de baixa tensão, manuais da ABB e da WEG, um datasheet oficial da ABB e uma ficha de manutenção simulada.
 
 ## Entregáveis
 
@@ -13,8 +13,7 @@ Sprints 3 e 4 do Challenge. O protótipo usa dados simulados de quatro motores d
 | 20 perguntas de troubleshooting | [Perguntas, respostas de referência e IDs de passagens relevantes](dados/perguntas_troubleshooting.json) |
 | Resultados | [Sprint 3](resultados/sprint3.json) · [Sprint 4](resultados/sprint4.json) · [Relatório diário](resultados/relatorio_diario.txt) · [Relatório semanal](resultados/relatorio_semanal.txt) |
 | Documento final | [Relatório unificado em PDF](output/pdf/relatorio_final_fiap_forzy.pdf) |
-| Governança da Sprint 4 | [Anexo técnico de integração e operação](docs/governanca-assistente.md) · [Amostra de auditoria por Trace ID](resultados/auditoria_demo.json) |
-| Demonstração | [Vídeo em MP4](output/video/demonstracao_fiap_forzy.mp4) · [Transcrição dos três cenários](resultados/demonstracao.json) |
+| Demonstração | [Vídeo não listado no YouTube](https://youtu.be/_xFmWZ4RyGo) · [Transcrição dos três cenários](resultados/demonstracao.json) |
 
 ## Executar no Colab
 
@@ -36,9 +35,7 @@ python -m unittest discover -s tests -v
 
 Execute `python -m motor_pln.avaliacao 3` ou `python -m motor_pln.avaliacao 4` para avaliar uma sprint por vez. O teste da Sprint 4 salva o índice de embeddings e os metadados em `tmp/indice`. Para voltar a um ativo com memória limpa, inicie outra sessão de chat.
 
-### Verificar permissões e auditoria
-
-Execute `python -m motor_pln.chat MT-042 --perfil consulta_documental_demo` para ver a mesma consulta com acesso apenas ao manual. O perfil `operador_demo` pode consultar a telemetria simulada e vincular uma decisão ao Trace ID com `decisao TRACE_ID aceitou`, `rejeitou` ou `escalou` como último argumento. A gravação local fica em `tmp/auditoria.sqlite3`. Os perfis oficiais, o provedor de identidade e a fila de ocorrências entram na integração com a plataforma do grupo. [Governança do assistente](docs/governanca-assistente.md)
+O assistente filtra as fontes pelo ativo e pelo perfil de demonstração. Cada resposta registra as fontes e um Trace ID em `tmp/auditoria.sqlite3` quando executada pelo terminal.
 
 ## Resultados da execução
 
@@ -50,4 +47,6 @@ Execute `python -m motor_pln.chat MT-042 --perfil consulta_documental_demo` para
 
 - Manual de motores de baixa tensão da ABB, 3GZF500730-85 rev. H, seções 7 e 10. [Manual oficial ABB](https://library.e.abb.com/public/86dc32be9e2e4f99a8afd1a97dec5bc4/3GZF500730-85%20RevH_EN%2006-2022_lowres.pdf)
 - Manual geral de motores elétricos WEG 50033244, seções 5 e 8. [Manual oficial WEG](https://static.weg.net/medias/downloadcenter/h0c/hfd/WEG-WMO-iom-installation-operation-and-maintenance-manual-of-electric-motors-50033244-manual-pt-en-es-web.pdf)
+- Datasheet ABB do M2BAX 160MLA 4, usado para o MT-042 simulado. [Datasheet oficial ABB](https://library.e.abb.com/public/cf5cc5ac5af64633a9035574b21c991b/9AKK108472A7720_en_A.pdf)
+- Registro simulado de inspeção preventiva do MT-063. [Ficha MP-MT063-01](dados/manuais/ficha-mt063.md)
 - Embeddings multilingual-e5-base e Qwen2.5-0.5B-Instruct com revisões fixas no código. [E5](https://huggingface.co/intfloat/multilingual-e5-base) · [Qwen](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)

@@ -3,7 +3,7 @@
   "perfis": {
     "operador_demo": {
       "ativos": ["MT-042", "MT-017", "MT-063", "MT-028"],
-      "documentos": ["ABB-3GZF500730-85@H-2022-06", "WEG-50033244@37-2025-06"],
+      "documentos": ["ABB-3GZF500730-85@H-2022-06", "WEG-50033244@37-2025-06", "ABB-9AKK108472A7720@A-2025-08", "MP-MT063-01@1.0.0"],
       "telemetria": true,
       "historico": true,
       "decidir": true

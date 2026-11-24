@@ -193,7 +193,7 @@
       "recuperados": [
         "abb-vibracao-base-1",
         "abb-vibracao-rolamento-1",
-        "abb-vibracao-acoplamento-1"
+        "abb-vibracao-alinhamento-1"
       ],
       "relevantes": [
         "abb-vibracao-base-1"
@@ -318,7 +318,7 @@
       "recuperados": [
         "weg-inspecao-visual-1",
         "weg-inspecao-frequencia-1",
-        "weg-placa-1"
+        "ficha-mt063-itens-1"
       ],
       "relevantes": [
         "weg-inspecao-visual-1"
@@ -368,7 +368,7 @@
       "recuperados": [
         "weg-inspecao-ventilacao-1",
         "weg-placa-1",
-        "weg-sem-graxeira-1"
+        "ficha-mt063-itens-1"
       ],
       "relevantes": [
         "weg-inspecao-ventilacao-1"
