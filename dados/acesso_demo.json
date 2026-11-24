@@ -1,0 +1,19 @@
+{
+  "versao": "demo-1.0.0",
+  "perfis": {
+    "operador_demo": {
+      "ativos": ["MT-042", "MT-017", "MT-063", "MT-028"],
+      "documentos": ["ABB-3GZF500730-85@H-2022-06", "WEG-50033244@37-2025-06"],
+      "telemetria": true,
+      "historico": true,
+      "decidir": true
+    },
+    "consulta_documental_demo": {
+      "ativos": ["MT-042"],
+      "documentos": ["ABB-3GZF500730-85@H-2022-06"],
+      "telemetria": false,
+      "historico": false,
+      "decidir": false
+    }
+  }
+}

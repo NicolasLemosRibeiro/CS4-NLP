@@ -15,6 +15,11 @@
           "abb-calor-tensao-1",
           "abb-calor-carga-1",
           "abb-velocidade-1"
+        ],
+        "tipo": "recomendacao_preliminar",
+        "fontes_motivadoras": [
+          "[S-007/UT-042]",
+          "[S-004/TT-042]"
         ]
       },
       {
@@ -29,7 +34,9 @@
           "abb-calor-fase-1",
           "abb-vibracao-fase-1",
           "abb-calor-ventilacao-1"
-        ]
+        ],
+        "tipo": "consulta_documental",
+        "fontes_motivadoras": []
       }
     ]
   },
@@ -49,6 +56,10 @@
           "abb-vibracao-alinhamento-1",
           "abb-raspagem-fixacao-1",
           "abb-calor-ventilacao-1"
+        ],
+        "tipo": "recomendacao_preliminar",
+        "fontes_motivadoras": [
+          "[S-008/VT-017]"
         ]
       },
       {
@@ -63,6 +74,10 @@
           "abb-vibracao-rolamento-1",
           "abb-vibracao-alinhamento-1",
           "abb-raspagem-fixacao-1"
+        ],
+        "tipo": "recomendacao_preliminar",
+        "fontes_motivadoras": [
+          "[S-008/VT-017]"
         ]
       }
     ]
@@ -83,6 +98,10 @@
           "weg-placa-1",
           "weg-inspecao-frequencia-1",
           "weg-inspecao-mancal-1"
+        ],
+        "tipo": "recomendacao_preliminar",
+        "fontes_motivadoras": [
+          "[S-010/HT-063]"
         ]
       },
       {
@@ -97,7 +116,9 @@
           "weg-inspecao-ventilacao-1",
           "weg-inspecao-mancal-1",
           "weg-inspecao-frequencia-1"
-        ]
+        ],
+        "tipo": "consulta_documental",
+        "fontes_motivadoras": []
       }
     ]
   }

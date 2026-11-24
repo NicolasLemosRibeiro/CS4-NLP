@@ -80,11 +80,11 @@ def ranking_metricas(ids, relevantes, k):
 
 
 def executar_cenarios(indice, seletor):
-    from .rag import Assistente
+    from .rag import criar_chat_demo
 
     cenarios = []
     for caso in ler_json("cenarios.json"):
-        chat = Assistente(indice, seletor, caso["ativo"])
+        chat = criar_chat_demo(indice, seletor, caso["ativo"])
         turnos = []
         for pergunta in caso["turnos"]:
             resposta = chat.perguntar(pergunta)
@@ -94,13 +94,14 @@ def executar_cenarios(indice, seletor):
                 "telemetria": resposta.telemetria, "fonte": fonte.citacao if fonte else "",
                 "chunk": fonte.id if fonte else "", "url": fonte.url + f"#page={fonte.pagina}" if fonte else "",
                 "recuperados": [p.chunk.id for p in resposta.recuperados],
+                "tipo": resposta.tipo, "fontes_motivadoras": resposta.fontes_motivadoras,
             })
         cenarios.append({"nome": caso["nome"], "ativo": caso["ativo"], "turnos": turnos})
     return cenarios
 
 
 def avaliar_sprint4(indice, seletor):
-    from .rag import Assistente, K
+    from .rag import K, criar_chat_demo
 
     perguntas = ler_json("perguntas_troubleshooting.json")
     ids_chunk = {c.id for c in indice.chunks}
@@ -110,7 +111,7 @@ def avaliar_sprint4(indice, seletor):
     for q in perguntas:
         if not q["relevantes"] or set(q["relevantes"]) - ids_chunk:
             raise ValueError(f"Gabarito inválido para {q['id']}")
-        chamada = Assistente(indice, seletor, q["ativo"]).perguntar(q["pergunta"])
+        chamada = criar_chat_demo(indice, seletor, q["ativo"]).perguntar(q["pergunta"])
         recuperados = {p.chunk.id: p.chunk for p in chamada.recuperados}
         escolhido = chamada.passagem.id if chamada.passagem else ""
         sustentado = int(chamada.texto == recuperados[escolhido].texto) if escolhido in recuperados else None
@@ -140,7 +141,7 @@ def avaliar_sprint4(indice, seletor):
 
 
 def avaliar_limites(indice, seletor):
-    from .rag import Assistente
+    from .rag import criar_chat_demo
 
     casos = [
         ("fora do domínio", "Quem venceu a Copa do Mundo de 2002?", "MT-042"),
@@ -151,17 +152,44 @@ def avaliar_limites(indice, seletor):
     ]
     saida = []
     for nome, pergunta, ativo in casos:
-        chat = Assistente(indice, seletor, ativo)
+        chat = criar_chat_demo(indice, seletor, ativo)
         resposta = chat.perguntar(pergunta)
         saida.append({"caso": nome, "pergunta": pergunta, "resposta": resposta.texto,
                       "absteve": resposta.passagem is None, "motivo": resposta.motivo})
     pergunta = "Qual torque em Nm devo aplicar aos parafusos da base do motor?"
-    chat = Assistente(indice, seletor, "MT-017")
-    passagens = indice.buscar(pergunta, chat.estado)
+    chat = criar_chat_demo(indice, seletor, "MT-017")
+    passagens = chat.buscar(pergunta)
     livre = seletor.resposta_livre_para_diagnostico(pergunta, passagens)
     return {"casos": saida, "diagnostico_geracao_livre": {
         "pergunta": pergunta, "passagens": {p.chunk.id: p.chunk.texto for p in passagens}, "saida": livre,
     }}
+
+
+def demonstrar_governanca(indice, seletor):
+    from .governanca import AcessoNegado
+    from .rag import criar_chat_demo
+
+    operador = criar_chat_demo(indice, seletor, "MT-042")
+    consulta = criar_chat_demo(indice, seletor, "MT-042", perfil="consulta_documental_demo")
+    pergunta = "Com aquecimento em operação e desequilíbrio de tensão nos terminais, o que verificar?"
+    recomendacao = operador.perguntar(pergunta)
+    operador.decidir(recomendacao.trace_id, "aceitou")
+    documental = consulta.perguntar(pergunta)
+    revisao = operador.perguntar("Qual torque em Nm devo aplicar aos parafusos da base do motor?")
+    operador.decidir(revisao.trace_id, "escalou")
+    try:
+        criar_chat_demo(indice, seletor, "MT-017", perfil="consulta_documental_demo")
+    except AcessoNegado:
+        ativo_protegido = True
+    else:
+        ativo_protegido = False
+    return {
+        "ativo_fora_do_escopo_recusado": ativo_protegido,
+        "resposta_sem_telemetria": documental.formatar(),
+        "recomendacao": operador.auditoria.evidencia(recomendacao.trace_id),
+        "consulta_documental": consulta.auditoria.evidencia(documental.trace_id),
+        "revisao_humana": operador.auditoria.evidencia(revisao.trace_id),
+    }
 
 
 def main():
@@ -183,6 +211,7 @@ def main():
         salvar_json(resultados, "sprint4.json")
         salvar_json(executar_cenarios(indice, seletor), "demonstracao.json")
         salvar_json(avaliar_limites(indice, seletor), "limites.json")
+        salvar_json(demonstrar_governanca(indice, seletor), "auditoria_demo.json")
         print("Sprint 4:", resultados["metricas"])
 
 

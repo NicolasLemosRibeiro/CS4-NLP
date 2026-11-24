@@ -13,6 +13,7 @@ Sprints 3 e 4 do Challenge. O protótipo usa dados simulados de quatro motores d
 | 20 perguntas de troubleshooting | [Perguntas, respostas de referência e IDs de passagens relevantes](dados/perguntas_troubleshooting.json) |
 | Resultados | [Sprint 3](resultados/sprint3.json) · [Sprint 4](resultados/sprint4.json) · [Relatório diário](resultados/relatorio_diario.txt) · [Relatório semanal](resultados/relatorio_semanal.txt) |
 | Documento final | [Relatório unificado em PDF](output/pdf/relatorio_final_fiap_forzy.pdf) |
+| Governança da Sprint 4 | [Anexo técnico de integração e operação](docs/governanca-assistente.md) · [Amostra de auditoria por Trace ID](resultados/auditoria_demo.json) |
 | Demonstração | [Vídeo em MP4](output/video/demonstracao_fiap_forzy.mp4) · [Transcrição dos três cenários](resultados/demonstracao.json) |
 
 ## Executar no Colab
@@ -30,9 +31,14 @@ Use Python 3.10 ou superior e rode os comandos na raiz do projeto.
 python -m pip install -r requirements.txt
 python -m motor_pln.avaliacao todos
 python -m motor_pln.chat MT-042
+python -m unittest discover -s tests -v
 ```
 
 Execute `python -m motor_pln.avaliacao 3` ou `python -m motor_pln.avaliacao 4` para avaliar uma sprint por vez. O teste da Sprint 4 salva o índice de embeddings e os metadados em `tmp/indice`. Para voltar a um ativo com memória limpa, inicie outra sessão de chat.
+
+### Verificar permissões e auditoria
+
+Execute `python -m motor_pln.chat MT-042 --perfil consulta_documental_demo` para ver a mesma consulta com acesso apenas ao manual. O perfil `operador_demo` pode consultar a telemetria simulada e vincular uma decisão ao Trace ID com `decisao TRACE_ID aceitou`, `rejeitou` ou `escalou` como último argumento. A gravação local fica em `tmp/auditoria.sqlite3`. Os perfis oficiais, o provedor de identidade e a fila de ocorrências entram na integração com a plataforma do grupo. [Governança do assistente](docs/governanca-assistente.md)
 
 ## Resultados da execução
 
