@@ -1,0 +1,10 @@
+Relatório operacional de 24/11/2026 até 25/11/2026 00:00 (fim exclusivo).
+Foram emitidos 5 alertas [S-004/TT-042] [S-007/UT-042] [S-008/VT-017] [S-010/HT-063] [S-011/VT-017].
+O nível leve teve 1 registro [S-010/HT-063].
+O nível moderado teve 2 registros [S-004/TT-042] [S-011/VT-017].
+O nível crítico teve 2 registros [S-007/UT-042] [S-008/VT-017].
+Equipamentos em risco pela última leitura de cada sensor na janela.
+MT-017 apresentou nível crítico em vibração do mancal [S-008/VT-017]. Encaminhar à manutenção para inspecionar o conjunto mecânico [S-008/VT-017].
+MT-042 apresentou nível crítico em desequilíbrio de tensão nos terminais [S-007/UT-042]. Encaminhar à manutenção para verificar as condições elétricas [S-007/UT-042].
+MT-042 apresentou nível moderado em temperatura do enrolamento [S-004/TT-042]. Encaminhar à manutenção para verificar as condições de refrigeração [S-004/TT-042].
+No MT-017, vibração do mancal subiu 2,8 mm/s entre 24/11 às 06:15 e 24/11 às 09:15 [S-011/VT-017] [S-008/VT-017].

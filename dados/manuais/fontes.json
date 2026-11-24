@@ -1,0 +1,14 @@
+{
+  "abb": {
+    "fabricante": "ABB",
+    "familia": "baixa tensão",
+    "documento": "ABB 3GZF500730-85, rev. H, 06/2022",
+    "url": "https://library.e.abb.com/public/86dc32be9e2e4f99a8afd1a97dec5bc4/3GZF500730-85%20RevH_EN%2006-2022_lowres.pdf"
+  },
+  "weg": {
+    "fabricante": "WEG",
+    "familia": "baixa tensão",
+    "documento": "WEG 50033244, manual geral de motores elétricos",
+    "url": "https://static.weg.net/medias/downloadcenter/h0c/hfd/WEG-WMO-iom-installation-operation-and-maintenance-manual-of-electric-motors-50033244-manual-pt-en-es-web.pdf"
+  }
+}

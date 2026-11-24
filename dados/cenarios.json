@@ -1,0 +1,14 @@
+[
+  {"nome":"Anomalia elétrica","ativo":"MT-042","turnos":[
+    "Com aquecimento em operação e desequilíbrio de tensão nos terminais, o que verificar?",
+    "E se o aquecimento vier de uma fase aberta? Quais conexões dos cabos devo pedir que a equipe verifique?"
+  ]},
+  {"nome":"Anomalia mecânica","ativo":"MT-017","turnos":[
+    "O motor vibra e os eixos do motor e da máquina acionada estão desalinhados. Qual ação a ABB indica?",
+    "E se a inspeção confirmar que o rolamento está danificado?"
+  ]},
+  {"nome":"Manutenção preventiva","ativo":"MT-063","turnos":[
+    "Onde conferir o tipo de lubrificante, a quantidade e o intervalo de relubrificação?",
+    "O que inspecionar no sistema de ventilação durante a manutenção preventiva?"
+  ]}
+]

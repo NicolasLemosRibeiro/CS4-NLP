@@ -1,0 +1,104 @@
+[
+  {
+    "nome": "Anomalia elétrica",
+    "ativo": "MT-042",
+    "turnos": [
+      {
+        "pergunta": "Com aquecimento em operação e desequilíbrio de tensão nos terminais, o que verificar?",
+        "texto": "Na presença de desequilíbrio da tensão nos terminais e aquecimento em operação, investigue defeitos nos condutores, nas conexões e nos transformadores de alimentação.",
+        "confianca": "alta",
+        "telemetria": "Alerta moderado no motor MT-042. A leitura de temperatura do enrolamento no sensor TT-042 ficou 18 °C acima da referência por 3 h. Registro em 24/11/2026 às 08:40 (UTC-0300). Encaminhe o alerta à manutenção para verificar as condições de refrigeração. [S-004/TT-042] Alerta crítico no motor MT-042. A leitura de desequilíbrio de tensão nos terminais no sensor UT-042 ficou 3,3 p.p. acima da referência por 1 h. Registro em 24/11/2026 às 09:00 (UTC-0300). Acione imediatamente a manutenção para verificar as condições elétricas e siga o procedimento interno de segurança. [S-007/UT-042]",
+        "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-calor-tensao-1]",
+        "chunk": "abb-calor-tensao-1",
+        "url": "https://library.e.abb.com/public/86dc32be9e2e4f99a8afd1a97dec5bc4/3GZF500730-85%20RevH_EN%2006-2022_lowres.pdf#page=26",
+        "recuperados": [
+          "abb-calor-tensao-1",
+          "abb-calor-carga-1",
+          "abb-velocidade-1"
+        ]
+      },
+      {
+        "pergunta": "E se o aquecimento vier de uma fase aberta? Quais conexões dos cabos devo pedir que a equipe verifique?",
+        "texto": "Uma fase aberta pode elevar a temperatura do motor. A equipe deve conferir a integridade das conexões dos cabos e dos terminais.",
+        "confianca": "alta",
+        "telemetria": "Alerta moderado no motor MT-042. A leitura de temperatura do enrolamento no sensor TT-042 ficou 18 °C acima da referência por 3 h. Registro em 24/11/2026 às 08:40 (UTC-0300). Encaminhe o alerta à manutenção para verificar as condições de refrigeração. [S-004/TT-042] Alerta crítico no motor MT-042. A leitura de desequilíbrio de tensão nos terminais no sensor UT-042 ficou 3,3 p.p. acima da referência por 1 h. Registro em 24/11/2026 às 09:00 (UTC-0300). Acione imediatamente a manutenção para verificar as condições elétricas e siga o procedimento interno de segurança. [S-007/UT-042]",
+        "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-calor-fase-1]",
+        "chunk": "abb-calor-fase-1",
+        "url": "https://library.e.abb.com/public/86dc32be9e2e4f99a8afd1a97dec5bc4/3GZF500730-85%20RevH_EN%2006-2022_lowres.pdf#page=26",
+        "recuperados": [
+          "abb-calor-fase-1",
+          "abb-vibracao-fase-1",
+          "abb-calor-ventilacao-1"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "Anomalia mecânica",
+    "ativo": "MT-017",
+    "turnos": [
+      {
+        "pergunta": "O motor vibra e os eixos do motor e da máquina acionada estão desalinhados. Qual ação a ABB indica?",
+        "texto": "Se for confirmado que a vibração decorre do desalinhamento do motor em relação à máquina acionada, a tabela indica realinhar o conjunto.",
+        "confianca": "alta",
+        "telemetria": "Alerta crítico no motor MT-017. A leitura de vibração do mancal no sensor VT-017 ficou 5,4 mm/s acima da referência por 2 h. Registro em 24/11/2026 às 09:15 (UTC-0300). Acione imediatamente a manutenção para inspecionar o conjunto mecânico e siga o procedimento interno de segurança. [S-008/VT-017]",
+        "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-vibracao-alinhamento-1]",
+        "chunk": "abb-vibracao-alinhamento-1",
+        "url": "https://library.e.abb.com/public/86dc32be9e2e4f99a8afd1a97dec5bc4/3GZF500730-85%20RevH_EN%2006-2022_lowres.pdf#page=26",
+        "recuperados": [
+          "abb-vibracao-alinhamento-1",
+          "abb-raspagem-fixacao-1",
+          "abb-calor-ventilacao-1"
+        ]
+      },
+      {
+        "pergunta": "E se a inspeção confirmar que o rolamento está danificado?",
+        "texto": "O rolamento defeituoso é uma das causas de vibração listadas. Se o defeito no rolamento for confirmado, a medida indicada é a substituição.",
+        "confianca": "moderada",
+        "telemetria": "Alerta crítico no motor MT-017. A leitura de vibração do mancal no sensor VT-017 ficou 5,4 mm/s acima da referência por 2 h. Registro em 24/11/2026 às 09:15 (UTC-0300). Acione imediatamente a manutenção para inspecionar o conjunto mecânico e siga o procedimento interno de segurança. [S-008/VT-017]",
+        "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-vibracao-rolamento-1]",
+        "chunk": "abb-vibracao-rolamento-1",
+        "url": "https://library.e.abb.com/public/86dc32be9e2e4f99a8afd1a97dec5bc4/3GZF500730-85%20RevH_EN%2006-2022_lowres.pdf#page=26",
+        "recuperados": [
+          "abb-vibracao-rolamento-1",
+          "abb-vibracao-alinhamento-1",
+          "abb-raspagem-fixacao-1"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "Manutenção preventiva",
+    "ativo": "MT-063",
+    "turnos": [
+      {
+        "pergunta": "Onde conferir o tipo de lubrificante, a quantidade e o intervalo de relubrificação?",
+        "texto": "Consulte a placa do motor para confirmar o tipo e a quantidade de graxa ou óleo e o intervalo prescrito de relubrificação. O procedimento depende do lubrificante adotado.",
+        "confianca": "alta",
+        "telemetria": "Alerta leve no motor MT-063. A leitura de horas acumuladas desde a última inspeção no sensor HT-063 ficou 20 h acima da referência por 1 h. Registro em 24/11/2026 às 09:30 (UTC-0300). Recomenda-se acompanhar as leituras e confirmar a janela de inspeção no plano de manutenção. [S-010/HT-063]",
+        "fonte": "WEG 50033244, manual geral de motores elétricos, §8.2, p. 42 [weg-placa-1]",
+        "chunk": "weg-placa-1",
+        "url": "https://static.weg.net/medias/downloadcenter/h0c/hfd/WEG-WMO-iom-installation-operation-and-maintenance-manual-of-electric-motors-50033244-manual-pt-en-es-web.pdf#page=42",
+        "recuperados": [
+          "weg-placa-1",
+          "weg-inspecao-frequencia-1",
+          "weg-inspecao-mancal-1"
+        ]
+      },
+      {
+        "pergunta": "O que inspecionar no sistema de ventilação durante a manutenção preventiva?",
+        "texto": "Confira o estado do ventilador e mantenha desobstruídas as entradas e as saídas de ar. Retire acúmulos externos de pó ou óleo para preservar a troca de calor da carcaça.",
+        "confianca": "moderada",
+        "telemetria": "Alerta leve no motor MT-063. A leitura de horas acumuladas desde a última inspeção no sensor HT-063 ficou 20 h acima da referência por 1 h. Registro em 24/11/2026 às 09:30 (UTC-0300). Recomenda-se acompanhar as leituras e confirmar a janela de inspeção no plano de manutenção. [S-010/HT-063]",
+        "fonte": "WEG 50033244, manual geral de motores elétricos, §8.1, p. 42 [weg-inspecao-ventilacao-1]",
+        "chunk": "weg-inspecao-ventilacao-1",
+        "url": "https://static.weg.net/medias/downloadcenter/h0c/hfd/WEG-WMO-iom-installation-operation-and-maintenance-manual-of-electric-motors-50033244-manual-pt-en-es-web.pdf#page=42",
+        "recuperados": [
+          "weg-inspecao-ventilacao-1",
+          "weg-inspecao-mancal-1",
+          "weg-inspecao-frequencia-1"
+        ]
+      }
+    ]
+  }
+]

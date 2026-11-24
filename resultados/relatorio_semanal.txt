@@ -1,0 +1,14 @@
+Relatório operacional de 18/11/2026 até 25/11/2026 00:00 (fim exclusivo).
+Foram emitidos 11 alertas [S-001/TT-042] [S-002/VT-017] [S-003/IT-028] [S-004/TT-042] [S-005/VT-017] [S-006/IT-028] [S-007/UT-042] [S-008/VT-017] [S-009/TT-028] [S-010/HT-063] [S-011/VT-017].
+O nível leve teve 4 registros [S-001/TT-042] [S-002/VT-017] [S-003/IT-028] [S-010/HT-063].
+O nível moderado teve 4 registros [S-004/TT-042] [S-005/VT-017] [S-006/IT-028] [S-011/VT-017].
+O nível crítico teve 3 registros [S-007/UT-042] [S-008/VT-017] [S-009/TT-028].
+Equipamentos em risco pela última leitura de cada sensor na janela.
+MT-017 apresentou nível crítico em vibração do mancal [S-008/VT-017]. Encaminhar à manutenção para inspecionar o conjunto mecânico [S-008/VT-017].
+MT-028 apresentou nível crítico em temperatura do enrolamento [S-009/TT-028]. Encaminhar à manutenção para verificar as condições de refrigeração [S-009/TT-028].
+MT-042 apresentou nível crítico em desequilíbrio de tensão nos terminais [S-007/UT-042]. Encaminhar à manutenção para verificar as condições elétricas [S-007/UT-042].
+MT-028 apresentou nível moderado em corrente de linha [S-006/IT-028]. Encaminhar à manutenção para verificar as condições elétricas [S-006/IT-028].
+MT-042 apresentou nível moderado em temperatura do enrolamento [S-004/TT-042]. Encaminhar à manutenção para verificar as condições de refrigeração [S-004/TT-042].
+No MT-042, temperatura do enrolamento subiu 9 °C entre 18/11 às 12:00 e 24/11 às 08:40 [S-001/TT-042] [S-004/TT-042].
+No MT-017, vibração do mancal subiu 2,8 mm/s entre 24/11 às 06:15 e 24/11 às 09:15 [S-011/VT-017] [S-008/VT-017].
+No MT-028, corrente de linha subiu 8 A entre 20/11 às 18:00 e 22/11 às 11:30 [S-003/IT-028] [S-006/IT-028].

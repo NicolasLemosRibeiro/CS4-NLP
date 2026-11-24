@@ -1,0 +1,6 @@
+{
+  "MT-042": {"fabricante": "ABB", "familia": "baixa tensão", "estado": "em operação com alerta elétrico"},
+  "MT-017": {"fabricante": "ABB", "familia": "baixa tensão", "estado": "em operação com alerta mecânico"},
+  "MT-063": {"fabricante": "WEG", "familia": "baixa tensão", "estado": "parada programada para inspeção"},
+  "MT-028": {"fabricante": "WEG", "familia": "baixa tensão", "estado": "em operação"}
+}

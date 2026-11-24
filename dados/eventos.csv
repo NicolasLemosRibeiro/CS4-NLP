@@ -1,0 +1,66 @@
+id,particao,rotulo,texto
+E-001,treino,manutenção corretiva,Técnico substituiu o rolamento danificado e restaurou o funcionamento do motor.
+E-002,treino,manutenção corretiva,O estator queimado foi rebobinado após a parada do equipamento.
+E-003,treino,manutenção corretiva,A equipe reparou a conexão interrompida e liberou o motor.
+E-004,treino,manutenção corretiva,Instalado ventilador novo para corrigir a falha de refrigeração.
+E-005,treino,manutenção corretiva,A oficina recuperou o eixo empenado e devolveu o ativo ao processo.
+E-006,treino,manutenção corretiva,Após a pane foi efetuada a troca do componente defeituoso.
+E-007,treino,manutenção corretiva,A manutenção refez o isolamento rompido antes de reenergizar.
+E-008,treino,manutenção corretiva,Ordem emergencial concluída com substituição do acoplamento quebrado.
+E-009,treino,manutenção preventiva,Inspeção periódica dos mancais foi registrada no plano mensal.
+E-010,treino,manutenção preventiva,Lubrificação programada do rolamento conforme intervalo de placa.
+E-011,treino,manutenção preventiva,Equipe programou reaperto de fixações para a próxima parada planejada.
+E-012,treino,manutenção preventiva,A ronda trimestral inclui limpeza das entradas de ventilação.
+E-013,treino,manutenção preventiva,A medição de isolamento foi agendada como parte da rotina anual.
+E-014,treino,manutenção preventiva,Óleo renovado na revisão periódica de acordo com o horímetro.
+E-015,treino,manutenção preventiva,Calendário de manutenção prevê conferência do alinhamento.
+E-016,treino,manutenção preventiva,Inspeção de rotina realizada antes do vencimento do plano.
+E-017,treino,anomalia elétrica,A corrente de uma fase ficou acima das demais durante o turno.
+E-018,treino,anomalia elétrica,Sensor registrou desequilíbrio de tensão nos terminais do motor.
+E-019,treino,anomalia elétrica,Relé detectou falta de fase durante a partida do motor.
+E-020,treino,anomalia elétrica,O ensaio indicou redução da resistência de isolamento do enrolamento.
+E-021,treino,anomalia elétrica,Foram observados picos de amperagem sem mudança de carga.
+E-022,treino,anomalia elétrica,A alimentação apresentou subtensão recorrente no instante da partida.
+E-023,treino,anomalia elétrica,Proteção elétrica sinalizou fuga para terra no circuito do estator.
+E-024,treino,anomalia elétrica,Abertura do disjuntor coincidiu com corrente elétrica acima do limite.
+E-025,treino,anomalia mecânica,O acelerômetro identificou vibração elevada no mancal dianteiro.
+E-026,treino,anomalia mecânica,Operador ouviu ruído de atrito perto da carenagem do ventilador.
+E-027,treino,anomalia mecânica,O eixo apresentou folga axial superior ao padrão observado.
+E-028,treino,anomalia mecânica,O conjunto vibra e apresenta suspeita de desalinhamento no acoplamento.
+E-029,treino,anomalia mecânica,Foi observada oscilação da base com movimentação dos chumbadores.
+E-030,treino,anomalia mecânica,Espectro mostra componente de desbalanceamento mecânico no rotor.
+E-031,treino,anomalia mecânica,Temperatura do mancal subiu acompanhada de ruído irregular no rolamento.
+E-032,treino,anomalia mecânica,Correia patina e o sensor aponta vibração anormal da polia.
+E-033,treino,operação normal,Motor seguiu em carga nominal com leituras dentro da faixa esperada.
+E-034,treino,operação normal,Vibração e corrente permaneceram estáveis no turno.
+E-035,treino,operação normal,A partida ocorreu normalmente sem registro de alarmes.
+E-036,treino,operação normal,Temperatura medida permaneceu dentro da referência operacional.
+E-037,treino,operação normal,Ronda confirmou operação regular e ausência de desvios.
+E-038,treino,operação normal,Sensor de tensão reportou valores esperados em todas as fases.
+E-039,treino,operação normal,Níveis de ruído e rotação ficaram no padrão habitual.
+E-040,treino,operação normal,Monitoramento indica condições estáveis do motor em funcionamento.
+E-041,teste,manutenção corretiva,O motor retornou à produção depois que a oficina trocou o ventilador avariado.
+E-042,teste,manutenção corretiva,A equipe eliminou a falha de isolamento refazendo o enrolamento.
+E-043,teste,manutenção corretiva,Foi feita a recuperação da base trincada para restabelecer o serviço.
+E-044,teste,manutenção corretiva,Após identificar desgaste grave no eixo a oficina realizou a substituição.
+E-045,teste,manutenção corretiva,Concluído o atendimento da pane com troca da proteção queimada.
+E-046,teste,manutenção preventiva,O plano de março inclui vistoria do ambiente e das aberturas de ar.
+E-047,teste,manutenção preventiva,Foi aberto chamado para relubrificação no próximo intervalo de revisão.
+E-048,teste,manutenção preventiva,Na parada programada a equipe verificou o aperto de fixações.
+E-049,teste,manutenção preventiva,Aferição rotineira do isolamento prevista para o início do mês.
+E-050,teste,manutenção preventiva,Os mancais entraram na agenda de inspeção por tempo de serviço.
+E-051,teste,anomalia elétrica,A tensão entre as fases ficou desigual quando a máquina assumiu carga.
+E-052,teste,anomalia elétrica,O circuito perdeu uma fase e o relé acusou desbalanceamento.
+E-053,teste,anomalia elétrica,Ensaio detectou fuga elétrica para carcaça durante a verificação.
+E-054,teste,anomalia elétrica,A corrente subiu durante a partida mesmo com a carga usual.
+E-055,teste,anomalia elétrica,A proteção atuou quando a alimentação caiu abaixo do esperado.
+E-056,teste,anomalia mecânica,A vibração axial aumentou e a inspeção apontou desalinhamento.
+E-057,teste,anomalia mecânica,Conjunto emite raspagem repetida perto da tampa do ventilador.
+E-058,teste,anomalia mecânica,A base se move sob carga e há sinais de fixação frouxa.
+E-059,teste,anomalia mecânica,Um rolamento apresenta folga perceptível e ruído áspero.
+E-060,teste,anomalia mecânica,A polia oscila a cada volta do eixo.
+E-061,teste,operação normal,As grandezas acompanhadas seguem na faixa usual durante a manhã.
+E-062,teste,operação normal,Leituras de corrente e vibração estão estáveis como no turno anterior.
+E-063,teste,operação normal,A máquina completou o ciclo sem indicação de falha.
+E-064,teste,operação normal,Nenhum alarme foi emitido e a rotação permaneceu regular.
+E-065,teste,operação normal,A tensão oscilou somente dentro da faixa prevista de operação.

@@ -1,0 +1,515 @@
+{
+  "metricas": {
+    "precision@3": 0.3333333333333333,
+    "recall@3": 1.0,
+    "context_precision@3": 0.975,
+    "hit@3": 1,
+    "top1": 0.95,
+    "answer_relevancy": 0.9,
+    "similaridade_com_referencia": 0.9427880376577378,
+    "cobertura_respostas": 1.0,
+    "faithfulness_extrativa": 1
+  },
+  "perguntas": [
+    {
+      "id": "Q01",
+      "pergunta": "Com tensão desequilibrada e aquecimento em serviço, por onde começar a investigação elétrica?",
+      "referencia": "Examinar os cabos, as ligações e os transformadores em busca de defeitos.",
+      "recuperados": [
+        "abb-calor-tensao-1",
+        "abb-calor-carga-1",
+        "abb-aceleracao-1"
+      ],
+      "relevantes": [
+        "abb-calor-tensao-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-calor-tensao-1",
+      "resposta": "Na presença de desequilíbrio da tensão nos terminais e aquecimento em operação, investigue defeitos nos condutores, nas conexões e nos transformadores de alimentação.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-calor-tensao-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.957379162311554
+    },
+    {
+      "id": "Q02",
+      "pergunta": "A aceleração demora e há queda de tensão ao dar a partida. O que a equipe deveria conferir?",
+      "referencia": "Procurar resistência elevada e verificar se os cabos têm bitola adequada.",
+      "recuperados": [
+        "abb-aceleracao-1",
+        "abb-velocidade-1",
+        "abb-partida-fusiveis-1"
+      ],
+      "relevantes": [
+        "abb-aceleracao-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-velocidade-1",
+      "resposta": "Uma queda de tensão na linha pode deixar a tensão dos terminais insuficiente para atingir a rotação nominal. A equipe deve verificar as ligações e o dimensionamento dos condutores.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 25 [abb-velocidade-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 0,
+      "similaridade_com_referencia": 0.92986661195755
+    },
+    {
+      "id": "Q03",
+      "pergunta": "A máquina inicia a operação e apaga logo depois por perda de alimentação. Quais pontos inspecionar?",
+      "referencia": "Buscar mau contato na alimentação, nos fusíveis e no comando.",
+      "recuperados": [
+        "abb-desliga-1",
+        "abb-calor-tensao-1",
+        "abb-calor-carga-1"
+      ],
+      "relevantes": [
+        "abb-desliga-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-desliga-1",
+      "resposta": "Quando o motor perde alimentação após entrar em funcionamento, investigue conexões frouxas na linha de alimentação, nos fusíveis e no circuito de comando.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 25 [abb-desliga-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9480365514755249
+    },
+    {
+      "id": "Q04",
+      "pergunta": "O motor está rodando ao contrário. Qual erro do sistema trifásico explica esse sintoma?",
+      "referencia": "Uma ordem errada das fases pode inverter o sentido de giro.",
+      "recuperados": [
+        "abb-sentido-1",
+        "abb-vibracao-fase-1",
+        "abb-calor-tensao-1"
+      ],
+      "relevantes": [
+        "abb-sentido-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-sentido-1",
+      "resposta": "A sequência incorreta das fases é uma causa de rotação invertida. A correção das ligações deve ser avaliada por pessoal qualificado no motor ou no quadro.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-sentido-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9618195295333862
+    },
+    {
+      "id": "Q05",
+      "pergunta": "Se houver falta de fase junto com a elevação de temperatura, em que componentes procurar mau contato?",
+      "referencia": "Verificar se cabos e terminais estão corretamente conectados.",
+      "recuperados": [
+        "abb-calor-fase-1",
+        "abb-vibracao-fase-1",
+        "abb-calor-tensao-1"
+      ],
+      "relevantes": [
+        "abb-calor-fase-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-calor-fase-1",
+      "resposta": "Uma fase aberta pode elevar a temperatura do motor. A equipe deve conferir a integridade das conexões dos cabos e dos terminais.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-calor-fase-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9268274307250977
+    },
+    {
+      "id": "Q06",
+      "pergunta": "As entradas de ar estão cheias de pó e o motor aquece. O que verificar na refrigeração?",
+      "referencia": "Liberar as aberturas e confirmar que o ar de refrigeração circula continuamente.",
+      "recuperados": [
+        "abb-calor-ventilacao-1",
+        "abb-calor-tensao-1",
+        "abb-calor-fase-1"
+      ],
+      "relevantes": [
+        "abb-calor-ventilacao-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-calor-ventilacao-1",
+      "resposta": "Poeira e sujeira podem bloquear a refrigeração. Verifique se as passagens de ar estão livres e se o fluxo de ventilação é contínuo.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-calor-ventilacao-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.940883994102478
+    },
+    {
+      "id": "Q07",
+      "pergunta": "A vibração aumentou e os eixos do motor e da carga parecem fora de centro. O que a ABB indica se isso for confirmado?",
+      "referencia": "Confirmado o desalinhamento como causa da vibração, realinhar o conjunto acionado.",
+      "recuperados": [
+        "abb-vibracao-alinhamento-1",
+        "abb-raspagem-fixacao-1",
+        "abb-partida-travada-1"
+      ],
+      "relevantes": [
+        "abb-vibracao-alinhamento-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-vibracao-alinhamento-1",
+      "resposta": "Se for confirmado que a vibração decorre do desalinhamento do motor em relação à máquina acionada, a tabela indica realinhar o conjunto.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-vibracao-alinhamento-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9716885089874268
+    },
+    {
+      "id": "Q08",
+      "pergunta": "Qual é a medida indicada se a vibração vier de uma fundação pouco rígida?",
+      "referencia": "Reforçar a base de suporte se a rigidez insuficiente for confirmada.",
+      "recuperados": [
+        "abb-vibracao-base-1",
+        "abb-vibracao-rolamento-1",
+        "abb-vibracao-acoplamento-1"
+      ],
+      "relevantes": [
+        "abb-vibracao-base-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-vibracao-base-1",
+      "resposta": "Uma base estruturalmente fraca pode contribuir para a vibração. Quando essa causa for confirmada, a tabela indica reforçar o suporte.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-vibracao-base-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9379988312721252
+    },
+    {
+      "id": "Q09",
+      "pergunta": "O componente de união entre eixos está desbalanceado e o conjunto vibra. Qual é a correção prevista?",
+      "referencia": "Balancear o acoplamento depois de confirmar a origem da vibração.",
+      "recuperados": [
+        "abb-vibracao-alinhamento-1",
+        "abb-vibracao-acoplamento-1",
+        "abb-vibracao-rolamento-1"
+      ],
+      "relevantes": [
+        "abb-vibracao-acoplamento-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 0.5,
+      "hit@3": 1,
+      "top1": 0,
+      "chunk_escolhido": "abb-vibracao-alinhamento-1",
+      "resposta": "Se for confirmado que a vibração decorre do desalinhamento do motor em relação à máquina acionada, a tabela indica realinhar o conjunto.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-vibracao-alinhamento-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 0,
+      "similaridade_com_referencia": 0.9520927667617798
+    },
+    {
+      "id": "Q10",
+      "pergunta": "Se ficar comprovado que o rolamento defeituoso é a origem da vibração, o que fazer?",
+      "referencia": "Trocar o rolamento defeituoso.",
+      "recuperados": [
+        "abb-vibracao-rolamento-1",
+        "abb-vibracao-alinhamento-1",
+        "abb-vibracao-base-1"
+      ],
+      "relevantes": [
+        "abb-vibracao-rolamento-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-vibracao-rolamento-1",
+      "resposta": "O rolamento defeituoso é uma das causas de vibração listadas. Se o defeito no rolamento for confirmado, a medida indicada é a substituição.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-vibracao-rolamento-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.8939721584320068
+    },
+    {
+      "id": "Q11",
+      "pergunta": "O ruído de raspagem vem da hélice encostando na cobertura do motor. Qual correção cabe?",
+      "referencia": "Corrigir a instalação do ventilador, que está tocando a cobertura.",
+      "recuperados": [
+        "abb-raspagem-ventilador-1",
+        "abb-raspagem-fixacao-1",
+        "abb-vibracao-alinhamento-1"
+      ],
+      "relevantes": [
+        "abb-raspagem-ventilador-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-raspagem-ventilador-1",
+      "resposta": "Quando o ruído de raspagem for causado pelo contato do ventilador com a tampa ou com sua proteção, a correção indicada é revisar a montagem do ventilador.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-raspagem-ventilador-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.936079740524292
+    },
+    {
+      "id": "Q12",
+      "pergunta": "A correia está com tração excessiva e o mancal ficou quente. O que ajustar após confirmar a causa?",
+      "referencia": "Diminuir a tração aplicada pela correia.",
+      "recuperados": [
+        "abb-mancal-correia-1",
+        "abb-mancal-graxa-1",
+        "abb-vibracao-rolamento-1"
+      ],
+      "relevantes": [
+        "abb-mancal-correia-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "abb-mancal-correia-1",
+      "resposta": "Se a tração excessiva da correia estiver aquecendo o mancal, a ação indicada é diminuir a tensão mecânica da correia.",
+      "fonte": "ABB 3GZF500730-85, rev. H, 06/2022, §10, tabela 10.1, p. 26 [abb-mancal-correia-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9375571012496948
+    },
+    {
+      "id": "Q13",
+      "pergunta": "Que itens visuais devo observar na ronda periódica do motor e da união com a máquina acionada?",
+      "referencia": "Avaliar visualmente motor e acoplamento, verificando ruído, vibração, alinhamento, desgaste, corrosão e danos.",
+      "recuperados": [
+        "weg-inspecao-visual-1",
+        "weg-inspecao-frequencia-1",
+        "weg-placa-1"
+      ],
+      "relevantes": [
+        "weg-inspecao-visual-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-inspecao-visual-1",
+      "resposta": "Na inspeção de rotina, examine visualmente o motor e o acoplamento. Observe alinhamento, vibração, ruído, desgaste, oxidação e danos aparentes.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §8.1, p. 42 [weg-inspecao-visual-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9676406383514404
+    },
+    {
+      "id": "Q14",
+      "pergunta": "O que determina de quanto em quanto tempo a inspeção de rotina deve ocorrer?",
+      "referencia": "A frequência depende da construção do motor, do serviço em que é aplicado e do ambiente de instalação.",
+      "recuperados": [
+        "weg-inspecao-frequencia-1",
+        "weg-inspecao-visual-1",
+        "weg-inspecao-mancal-1"
+      ],
+      "relevantes": [
+        "weg-inspecao-frequencia-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-inspecao-frequencia-1",
+      "resposta": "Defina a frequência das inspeções a partir do tipo de motor, da aplicação e das condições do local de instalação.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §8.1, p. 42 [weg-inspecao-frequencia-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9790313243865967
+    },
+    {
+      "id": "Q15",
+      "pergunta": "Que pontos da ventilação devo incluir na parada preventiva do motor?",
+      "referencia": "Inspecionar o ventilador e garantir vias livres para entrada e saída de ar. Manter a superfície da carcaça limpa.",
+      "recuperados": [
+        "weg-inspecao-ventilacao-1",
+        "weg-placa-1",
+        "weg-sem-graxeira-1"
+      ],
+      "relevantes": [
+        "weg-inspecao-ventilacao-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-inspecao-ventilacao-1",
+      "resposta": "Confira o estado do ventilador e mantenha desobstruídas as entradas e as saídas de ar. Retire acúmulos externos de pó ou óleo para preservar a troca de calor da carcaça.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §8.1, p. 42 [weg-inspecao-ventilacao-1]",
+      "confianca": "moderada",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9737420678138733
+    },
+    {
+      "id": "Q16",
+      "pergunta": "Como saber qual lubrificante usar, a quantidade e a integração dessa tarefa ao cronograma?",
+      "referencia": "Usar a placa de identificação como referência para tipo, quantidade e periodicidade da lubrificação.",
+      "recuperados": [
+        "weg-placa-1",
+        "weg-inspecao-mancal-1",
+        "weg-inspecao-frequencia-1"
+      ],
+      "relevantes": [
+        "weg-placa-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-placa-1",
+      "resposta": "Consulte a placa do motor para confirmar o tipo e a quantidade de graxa ou óleo e o intervalo prescrito de relubrificação. O procedimento depende do lubrificante adotado.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §8.2, p. 42 [weg-placa-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9247516393661499
+    },
+    {
+      "id": "Q17",
+      "pergunta": "Quando preciso trocar os rolamentos blindados de um motor sem graxeira?",
+      "referencia": "Substituí-los quando terminar a vida útil da graxa e consultar o plano preventivo.",
+      "recuperados": [
+        "weg-sem-graxeira-1",
+        "weg-graxas-1",
+        "weg-placa-1"
+      ],
+      "relevantes": [
+        "weg-sem-graxeira-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-sem-graxeira-1",
+      "resposta": "Para motores sem graxeira, consulte o plano preventivo. Nos rolamentos blindados, programe sua substituição quando a graxa atingir o fim de sua vida útil.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §8.2.1.1, p. 48 [weg-sem-graxeira-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9339638948440552
+    },
+    {
+      "id": "Q18",
+      "pergunta": "Pode misturar a graxa antiga com outra? O que preparar antes de mudar de produto?",
+      "referencia": "Evitar a mistura. Limpar o rolamento e o caminho de lubrificação antes da aplicação do novo produto.",
+      "recuperados": [
+        "weg-graxas-1",
+        "weg-graxa-excesso-1",
+        "weg-sem-graxeira-1"
+      ],
+      "relevantes": [
+        "weg-graxas-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-graxas-1",
+      "resposta": "Evite misturar graxas. Antes de aplicar um novo tipo, é necessário limpar os rolamentos e os canais de lubrificação. A WEG orienta consultá-la para trocar a graxa Mobil Polyrex EM.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §8.2.1.3, p. 49 [weg-graxas-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9284512400627136
+    },
+    {
+      "id": "Q19",
+      "pergunta": "Depois de renovar o óleo do mancal, qual indicação de nível devo ver no visor?",
+      "referencia": "O nível deve atingir a metade da janela de inspeção.",
+      "recuperados": [
+        "weg-oleo-1",
+        "weg-inspecao-mancal-1",
+        "weg-placa-1"
+      ],
+      "relevantes": [
+        "weg-oleo-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-oleo-1",
+      "resposta": "Use a especificação e o volume indicados na placa. Após a troca de óleo do mancal, o nível deve ficar na metade do visor.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §8.2.2, p. 49 [weg-oleo-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9145424962043762
+    },
+    {
+      "id": "Q20",
+      "pergunta": "Em que condição deve estar o motor para a equipe medir sua resistência de isolamento?",
+      "referencia": "O teste exige motor parado, frio e completamente desligado da rede.",
+      "recuperados": [
+        "weg-isolamento-1",
+        "weg-inspecao-mancal-1",
+        "weg-inspecao-visual-1"
+      ],
+      "relevantes": [
+        "weg-isolamento-1"
+      ],
+      "precision@3": 0.3333333333333333,
+      "recall@3": 1.0,
+      "context_precision@3": 1.0,
+      "hit@3": 1,
+      "top1": 1,
+      "chunk_escolhido": "weg-isolamento-1",
+      "resposta": "Faça a medição com o motor frio, parado e totalmente separado da alimentação. A verificação envolve instrumento apropriado e descarga dos terminais antes e depois da medição.",
+      "fonte": "WEG 50033244, manual geral de motores elétricos, §5.4.1, p. 19 [weg-isolamento-1]",
+      "confianca": "alta",
+      "faithfulness_extrativa": 1,
+      "answer_relevancy": 1,
+      "similaridade_com_referencia": 0.9394350647926331
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "classificacao": {
+    "manutenção corretiva": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "manutenção preventiva": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "anomalia elétrica": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "anomalia mecânica": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "operação normal": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 5.0
+    },
+    "accuracy": 0.96,
+    "macro avg": {
+      "precision": 0.9666666666666666,
+      "recall": 0.96,
+      "f1-score": 0.9595959595959596,
+      "support": 25.0
+    },
+    "weighted avg": {
+      "precision": 0.9666666666666667,
+      "recall": 0.96,
+      "f1-score": 0.9595959595959596,
+      "support": 25.0
+    }
+  },
+  "matriz_confusao": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "erros_classificacao": [
+    {
+      "id": "E-051",
+      "esperado": "anomalia elétrica",
+      "previsto": "operação normal"
+    }
+  ],
+  "perda_treino": [
+    1.640934157371521,
+    1.5975868463516236,
+    1.5782966613769531,
+    1.54536874294281,
+    1.5130260467529297,
+    1.4584666967391968,
+    1.3899384021759034,
+    1.292333984375
+  ],
+  "baseline_tfidf": {
+    "metricas": {
+      "manutenção corretiva": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "manutenção preventiva": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "anomalia elétrica": {
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1-score": 0.8333333333333334,
+        "support": 5.0
+      },
+      "anomalia mecânica": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "operação normal": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "accuracy": 0.88,
+      "macro avg": {
+        "precision": 0.9028571428571428,
+        "recall": 0.8799999999999999,
+        "f1-score": 0.8822222222222222,
+        "support": 25.0
+      },
+      "weighted avg": {
+        "precision": 0.9028571428571428,
+        "recall": 0.88,
+        "f1-score": 0.8822222222222222,
+        "support": 25.0
+      }
+    },
+    "matriz_confusao": [
+      [
+        4,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        4
+      ]
+    ],
+    "erros": [
+      {
+        "id": "E-043",
+        "esperado": "manutenção corretiva",
+        "previsto": "anomalia mecânica"
+      },
+      {
+        "id": "E-058",
+        "esperado": "anomalia mecânica",
+        "previsto": "anomalia elétrica"
+      },
+      {
+        "id": "E-063",
+        "esperado": "operação normal",
+        "previsto": "anomalia elétrica"
+      }
+    ]
+  },
+  "rouge_alertas": {
+    "ROUGE-1": 0.5181889524385669,
+    "ROUGE-2": 0.32145389397792223,
+    "ROUGE-L": 0.4760004703566038
+  },
+  "alertas": [
+    {
+      "id": "S-001",
+      "severidade": "leve",
+      "texto": "Alerta leve no motor MT-042. A leitura de temperatura do enrolamento no sensor TT-042 ficou 9 °C acima da referência por 1 h. Registro em 18/11/2026 às 12:00 (UTC-0300). Recomenda-se acompanhar as leituras e verificar as condições de refrigeração. [S-001/TT-042]",
+      "rouge": {
+        "ROUGE-1": 0.4788732394366197,
+        "ROUGE-2": 0.3188405797101449,
+        "ROUGE-L": 0.4788732394366197
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-002",
+      "severidade": "leve",
+      "texto": "Alerta leve no motor MT-017. A leitura de vibração do mancal no sensor VT-017 ficou 0,9 mm/s acima da referência por 2 h. Registro em 19/11/2026 às 10:00 (UTC-0300). Recomenda-se acompanhar as leituras e inspecionar o conjunto mecânico. [S-002/VT-017]",
+      "rouge": {
+        "ROUGE-1": 0.5454545454545454,
+        "ROUGE-2": 0.4,
+        "ROUGE-L": 0.5454545454545454
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-003",
+      "severidade": "leve",
+      "texto": "Alerta leve no motor MT-028. A leitura de corrente de linha no sensor IT-028 ficou 3 A abaixo da referência por 1 h. Registro em 20/11/2026 às 18:00 (UTC-0300). Recomenda-se acompanhar as leituras e verificar as condições elétricas. [S-003/IT-028]",
+      "rouge": {
+        "ROUGE-1": 0.5507246376811594,
+        "ROUGE-2": 0.3283582089552239,
+        "ROUGE-L": 0.5217391304347826
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-004",
+      "severidade": "moderado",
+      "texto": "Alerta moderado no motor MT-042. A leitura de temperatura do enrolamento no sensor TT-042 ficou 18 °C acima da referência por 3 h. Registro em 24/11/2026 às 08:40 (UTC-0300). Encaminhe o alerta à manutenção para verificar as condições de refrigeração. [S-004/TT-042]",
+      "rouge": {
+        "ROUGE-1": 0.5070422535211268,
+        "ROUGE-2": 0.34782608695652173,
+        "ROUGE-L": 0.5070422535211268
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-005",
+      "severidade": "moderado",
+      "texto": "Alerta moderado no motor MT-017. A leitura de vibração do mancal no sensor VT-017 ficou 2 mm/s acima da referência por 2 h. Registro em 21/11/2026 às 09:30 (UTC-0300). Encaminhe o alerta à manutenção para inspecionar o conjunto mecânico. [S-005/VT-017]",
+      "rouge": {
+        "ROUGE-1": 0.5070422535211268,
+        "ROUGE-2": 0.2608695652173913,
+        "ROUGE-L": 0.4507042253521127
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-006",
+      "severidade": "moderado",
+      "texto": "Alerta moderado no motor MT-028. A leitura de corrente de linha no sensor IT-028 ficou 5 A acima da referência por 1 h e 30 min. Registro em 22/11/2026 às 11:30 (UTC-0300). Encaminhe o alerta à manutenção para verificar as condições elétricas. [S-006/IT-028]",
+      "rouge": {
+        "ROUGE-1": 0.4444444444444444,
+        "ROUGE-2": 0.3142857142857143,
+        "ROUGE-L": 0.4444444444444444
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-007",
+      "severidade": "critico",
+      "texto": "Alerta crítico no motor MT-042. A leitura de desequilíbrio de tensão nos terminais no sensor UT-042 ficou 3,3 p.p. acima da referência por 1 h. Registro em 24/11/2026 às 09:00 (UTC-0300). Acione imediatamente a manutenção para verificar as condições elétricas e siga o procedimento interno de segurança. [S-007/UT-042]",
+      "rouge": {
+        "ROUGE-1": 0.5121951219512195,
+        "ROUGE-2": 0.275,
+        "ROUGE-L": 0.4146341463414634
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-008",
+      "severidade": "critico",
+      "texto": "Alerta crítico no motor MT-017. A leitura de vibração do mancal no sensor VT-017 ficou 5,4 mm/s acima da referência por 2 h. Registro em 24/11/2026 às 09:15 (UTC-0300). Acione imediatamente a manutenção para inspecionar o conjunto mecânico e siga o procedimento interno de segurança. [S-008/VT-017]",
+      "rouge": {
+        "ROUGE-1": 0.611764705882353,
+        "ROUGE-2": 0.3614457831325301,
+        "ROUGE-L": 0.5176470588235295
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-009",
+      "severidade": "critico",
+      "texto": "Alerta crítico no motor MT-028. A leitura de temperatura do enrolamento no sensor TT-028 ficou 33 °C acima da referência por 2 h. Registro em 23/11/2026 às 20:00 (UTC-0300). Acione imediatamente a manutenção para verificar as condições de refrigeração e siga o procedimento interno de segurança. [S-009/TT-028]",
+      "rouge": {
+        "ROUGE-1": 0.5714285714285714,
+        "ROUGE-2": 0.4,
+        "ROUGE-L": 0.5714285714285714
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-010",
+      "severidade": "leve",
+      "texto": "Alerta leve no motor MT-063. A leitura de horas acumuladas desde a última inspeção no sensor HT-063 ficou 20 h acima da referência por 1 h. Registro em 24/11/2026 às 09:30 (UTC-0300). Recomenda-se acompanhar as leituras e confirmar a janela de inspeção no plano de manutenção. [S-010/HT-063]",
+      "rouge": {
+        "ROUGE-1": 0.4358974358974359,
+        "ROUGE-2": 0.21052631578947367,
+        "ROUGE-L": 0.3333333333333333
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    },
+    {
+      "id": "S-011",
+      "severidade": "moderado",
+      "texto": "Alerta moderado no motor MT-017. A leitura de vibração do mancal no sensor VT-017 ficou 2,6 mm/s acima da referência por 1 h. Registro em 24/11/2026 às 06:15 (UTC-0300). Encaminhe o alerta à manutenção para inspecionar o conjunto mecânico. [S-011/VT-017]",
+      "rouge": {
+        "ROUGE-1": 0.5352112676056338,
+        "ROUGE-2": 0.3188405797101449,
+        "ROUGE-L": 0.4507042253521127
+      },
+      "checklist": {
+        "leitura_e_ativo_identificaveis": true,
+        "desvio_janela_e_fonte_presentes": true,
+        "acao_preliminar_presente": true
+      }
+    }
+  ],
+  "relatorios": {
+    "diario": {
+      "rouge": {
+        "ROUGE-1": 0.463768115942029,
+        "ROUGE-2": 0.12682926829268293,
+        "ROUGE-L": 0.2028985507246377
+      },
+      "checklist": {
+        "linhas_com_fontes": 8,
+        "linhas_factuais": 8,
+        "ids_sensor_validos": true,
+        "cobre_alertas_risco_tendencia_acao": true
+      }
+    },
+    "semanal": {
+      "rouge": {
+        "ROUGE-1": 0.3841059602649007,
+        "ROUGE-2": 0.14666666666666667,
+        "ROUGE-L": 0.2582781456953642
+      },
+      "checklist": {
+        "linhas_com_fontes": 12,
+        "linhas_factuais": 12,
+        "ids_sensor_validos": true,
+        "cobre_alertas_risco_tendencia_acao": true
+      }
+    }
+  }
+}
